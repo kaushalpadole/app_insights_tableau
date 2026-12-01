@@ -164,7 +164,7 @@ ELSEIF [Price USD] < 50 THEN "$20–$49.99"
 ELSEIF [Price USD] < 100 THEN "$50–$99.99"
 ELSE "$100+" END
 
--- Size Band (null-safe)
+-- Size Band
 IF ISNULL([Size MB]) THEN "Varies with device"
 ELSEIF [Size MB] < 5 THEN "0–5 MB"
 ELSEIF [Size MB] < 10 THEN "5–10 MB"
@@ -173,14 +173,12 @@ ELSEIF [Size MB] < 50 THEN "25–50 MB"
 ELSEIF [Size MB] < 75 THEN "50–75 MB"
 ELSE "75–100 MB" END
 
--- Primary Genre (split "Education;Pretend Play")
+-- Genre Split (split "Education;Pretend Play")
 TRIM( SPLIT([Genres], ";", 1) )
 
 -- Reviews Filter (uses parameter Min Reviews = 1000)
 [Reviews] >= [Min Reviews]
 
--- Rating Score (rank by rating, tie-break by reviews)
-MAX([Rating]) * 100000000 + MAX([Reviews])
 ```
 
 **Parameter:** `Min Reviews` (default **1,000**) lets users set a minimum review count so tiny apps with a perfect 5.0 don't dominate "highest rated" lists.
