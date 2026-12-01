@@ -58,7 +58,8 @@ Visuals: Apps Distribution (Free vs Paid), Content Rating: Free vs Paid heatmap,
 
 **Dashboard 2:** Most Reviewed Apps · Price vs Avg Rating · Total Apps By Installs · Size vs Installs
 
-<img width="800" height="500" alt="Screenshot 2026-10-10 232522" src="https://github.com/user-attachments/assets/375fbebf-79e9-4efb-9922-afb10aae5800" />
+<img width="1647" height="1045" alt="Screenshot 2026-12-01 173028" src="https://github.com/user-attachments/assets/81102e0a-78bd-4720-889d-9e329e3b46e3" />
+
 
 ---
 
