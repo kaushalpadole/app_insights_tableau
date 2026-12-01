@@ -54,7 +54,8 @@ A mobile-app company has acquired Google Play Store data. Management wants to kn
 
 Visuals: Apps Distribution (Free vs Paid), Content Rating: Free vs Paid heatmap, Top 5 Categories By Installs, Updates Trend.
 
-<img width="800" height="400" alt="Screenshot 2026-10-10 230959" src="https://github.com/user-attachments/assets/21689c0c-18fd-43dc-aee4-bcd8cc6dacbc" />
+<img width="1917" height="1035" alt="Screenshot 2026-12-01 172934" src="https://github.com/user-attachments/assets/059757ce-943c-4eba-ab9d-38248d31a571" />
+
 
 **Dashboard 2:** Most Reviewed Apps · Price vs Avg Rating · Total Apps By Installs · Size vs Installs
 
