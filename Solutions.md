@@ -100,9 +100,14 @@ Paid application developers should encourage users to provide feedback and focus
 
 ### Q9. What is the average app size for each category?
 
-**Answer:** The updated dashboards do not contain a separate average app size by category visualization. Therefore, exact category-level average sizes have not been revalidated following the data source restoration.
+**Answer:**
 
-**Insight:** Developers should establish category-specific application size targets, considering functionality, performance, and device storage requirements.
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/d96cacdf-333e-4acb-8a89-992889836ae9" />
+
+
+**Insight:** Among the ten displayed categories, Game has the highest average application size at **44.37 MB**, followed by Family at **28.32 MB** and Travel & Local at **24.65 MB**. Gaming applications generally require more storage due to graphics, animations, audio, and other multimedia assets.
+
+**Recommendation:** Game developers should prioritize asset compression, efficient resource management, and on-demand content downloads to reduce application size without compromising functionality or user experience. Developers should establish category-specific size targets to improve accessibility for users with limited device storage.
 
 ---
 
